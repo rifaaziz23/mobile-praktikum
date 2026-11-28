@@ -19,6 +19,7 @@ class ThemeProvider extends ChangeNotifier {
     final prefs = await SharedPreferences.getInstance();
     final isDark = prefs.getBool(_themeKey) ?? false;
     _themeMode = isDark ? ThemeMode.dark : ThemeMode.light;
+    notifyListeners();
   }
 
   void toggleTheme(bool isOn) async {
