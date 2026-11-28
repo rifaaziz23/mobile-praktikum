@@ -12,8 +12,6 @@ void main() async {
   );
 }
 
-final List<String> setting = ['Tampilan', 'Penyimpanan'];
-
 class MyApp extends StatelessWidget {
   const MyApp({super.key});
 
